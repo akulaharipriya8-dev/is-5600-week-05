@@ -28,6 +28,7 @@ async function listProducts(req, res) {
 }
 
 
+
 /**
  * Get a single product
  * @param {object} req
